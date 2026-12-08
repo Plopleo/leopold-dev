@@ -100,6 +100,10 @@ export function ContactDialog({ t, lang }) {
                 {pending && <span className="loading loading-spinner loading-sm" />}
                 {pending ? t.sending : t.submit}
               </button>
+              <p className="text-xs text-center text-base-content/60">
+                {t.privacy}{" "}
+                <a href={`/${lang}/legal`} className="link">{t.legalLink}</a>
+              </p>
             </form>
           </>
         )}

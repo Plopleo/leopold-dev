@@ -76,6 +76,10 @@ export default async function Home({ params }) {
             <Link href={`/${lang}/projects`} className="link link-hover text-sm text-base-content/70 mt-4">
               {t.projects.link} →
             </Link>
+
+            <Link href={`/${lang}/legal`} className="link link-hover text-xs text-base-content/50 mt-2">
+              {t.legal}
+            </Link>
           </div>
         </div>
 

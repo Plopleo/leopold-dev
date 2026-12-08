@@ -55,6 +55,7 @@ const dictionaries = {
       ],
     },
     cta: "Parlons de votre projet",
+    legal: "Mentions légales",
     contact: {
       title: "Parlons de votre projet",
       subtitle: "Quelques mots suffisent, je reviens vers vous rapidement.",
@@ -70,6 +71,8 @@ const dictionaries = {
       invalid: "Merci de remplir tous les champs.",
       error: "L'envoi n'a pas fonctionné. Vous pouvez m'écrire directement à leopold.pelissier@gmail.com.",
       close: "Fermer",
+      privacy: "Vos informations servent uniquement à vous répondre.",
+      legalLink: "En savoir plus",
     },
     projects: {
       title: "Projets personnels",
@@ -143,6 +146,7 @@ const dictionaries = {
       ],
     },
     cta: "Let's talk about your project",
+    legal: "Legal notice",
     contact: {
       title: "Let's talk about your project",
       subtitle: "A few words are enough, I'll get back to you quickly.",
@@ -158,6 +162,8 @@ const dictionaries = {
       invalid: "Please fill in all the fields.",
       error: "Sending failed. You can email me directly at leopold.pelissier@gmail.com.",
       close: "Close",
+      privacy: "Your details are only used to reply to you.",
+      legalLink: "Learn more",
     },
     projects: {
       title: "Side projects",
