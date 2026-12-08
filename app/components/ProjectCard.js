@@ -1,4 +1,4 @@
-export default function ProjectCard({ title, description, tags = [], projectUrl, sourceUrl }) {
+export default function ProjectCard({ title, description, tags = [], projectUrl, sourceUrl, visitLabel = "Visit website", sourceLabel = "Source code" }) {
   return (
     <div className="card bg-base-100 shadow-sm">
       <div className="card-body p-4">
@@ -20,7 +20,7 @@ export default function ProjectCard({ title, description, tags = [], projectUrl,
         <div className="card-actions justify-end mt-3">
           {projectUrl && (
             <a href={projectUrl} target="_blank" className="btn btn-primary btn-sm">
-              Visit website
+              {visitLabel}
 
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="size-4">
                 <path fillRule="evenodd" d="M4.25 5.5a.75.75 0 0 0-.75.75v8.5c0 .414.336.75.75.75h8.5a.75.75 0 0 0 .75-.75v-4a.75.75 0 0 1 1.5 0v4A2.25 2.25 0 0 1 12.75 17h-8.5A2.25 2.25 0 0 1 2 14.75v-8.5A2.25 2.25 0 0 1 4.25 4h5a.75.75 0 0 1 0 1.5h-5Z" clipRule="evenodd" />
@@ -31,7 +31,7 @@ export default function ProjectCard({ title, description, tags = [], projectUrl,
           )}
           {sourceUrl && (
             <a href={sourceUrl} target="_blank" className="btn btn-outline btn-sm">
-              Source Code
+              {sourceLabel}
             </a>
           )}
         </div>
