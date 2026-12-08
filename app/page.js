@@ -70,13 +70,24 @@ export default function Home() {
           <h2 className="text-3xl font-bold mb-6">My Projects</h2>
           <div className="grid gap-6 max-w-xl">
             <ProjectCard
-              title="Book a room"
-              description="Smart workspace management for office and coworking."
+              title="Maps to Lead"
+              description="Turn any Google Maps search into a lead list with emails, phone numbers and social profiles."
               tags={[
                 { name: "Next.js", color: "badge-primary" },
-                { name: "MongoDB", color: "badge-warning" }
+                { name: "PostgreSQL", color: "badge-info" }
               ]}
-              projectUrl="https://bookaroom.work/"
+              projectUrl="https://mapstolead.com/"
+            />
+
+            <ProjectCard
+              title="Lunapair"
+              description="Cycle tracking for couples: one person tracks, their partner gets a heads-up and tips for each phase."
+              tags={[
+                { name: "Expo", color: "badge-secondary" },
+                { name: "Next.js", color: "badge-primary" },
+                { name: "PostgreSQL", color: "badge-info" }
+              ]}
+              projectUrl="https://lunapair.app/"
             />
 
             <ProjectCard
